@@ -10,7 +10,7 @@ from unity_assets import APP, WORK, UnityPy, archive, check, sha
 from repack import RESOURCES, repack
 import tables
 
-BUILD = "0.1.57"
+BUILD = "0.8.0"
 SOURCE = "9dbe8deb6d7f08ec9a7a24baa6bd570b4f8f478fae703a73fdefbe2f51aade03"
 PATH = APP / "archive.psarc"
 QA = WORK / "qa" / BUILD

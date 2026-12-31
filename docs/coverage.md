@@ -190,3 +190,5 @@ Playtesting covered representative scenes and UI across multiple builds. It incl
 0.1.55 passed the package audit. In Vita3K with the cheat file, the name form, cursor stops, space rule, 12-letter limit, backspace, Reset, prompt, a custom speaker label and new save subtitles were checked. Still untested: the form without the cheat file, loading older saves in this build, voiced lines and default-name branches after typing Hinako, the 12 shortened lines in game, and a physical Vita.
 
 0.1.57 passed the audit with new checks for script numbers and box length. SHA-256 965e3363e34a2a1ef8fe4601cfd401f833a92c3f13dc07635f68bd5d372c3c4d. The name entry works with and without the cheat file in Vita3K. An older save, one fight, the defeat choices and Totomaru's route to May 3 were played. The other four routes and a physical Vita remain untested.
+
+0.8.0 has the same 37 game files as 0.1.57. The English PKG was built with Retro Trans 0.5.30 and installed in Vita3K with all 133 files matching. With the movie pack and name entry file added, the name form, first story lines, an older save, the start of a fight and the subtitled bonus episode were checked.

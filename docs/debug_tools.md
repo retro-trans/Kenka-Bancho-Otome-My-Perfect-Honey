@@ -1,4 +1,4 @@
-# PCSG01042 · 0.1.57
+# PCSG01042 · 0.8.0
 
 Run from the project root with Python 3.11 and Pillow. The local UnityPy 1.25.4 dependencies are under work/qa/python. Use the dedicated muted Vita3K headless profile in work/emulator/vita3k-headless. The original package and installed base are private inputs. The patch uses decrypted files from the JP 01.02 install.
 
@@ -82,3 +82,7 @@ tools/name_patch.py --write builds PCSG01042.psv, a Vita3K cheat file with ARM w
 UnityPy can change script numbers when it saves a serialized file. Pass every saved file through tools/scene_types.py restore. The audit compares the numbers with the original.
 
 Dialogue boxes hold up to 200 characters after tools/text_limit.py reorders two components in level7. The audit checks the longest box.
+
+## Release
+
+tools/release.py packs a public release from the current build. Run inventory once, then pack, test and finish. It needs a checkout of retro-trans-tools, the original PKG and its licence. Retro Trans accepts at most 64 MiB of Vita patches, so the six ending rolls and the bonus episode go into a separate movie pack. The test builds the English PKG, installs it in a separate Vita3K and compares every file.

@@ -1,5 +1,6 @@
 from pathlib import Path
 import argparse
+import re
 import shutil
 import subprocess
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -35,7 +36,7 @@ def main():
     qa = WORK/"qa"/BUILD
     previous = None
     if args.reuse:
-        check(args.reuse.startswith("0.1.") and args.reuse[4:].isdigit() and args.reuse!=BUILD,"Invalid prior build")
+        check(re.fullmatch(r"0\.\d+\.\d+",args.reuse) and args.reuse!=BUILD,"Invalid prior build")
         previous = WORK/"qa"/args.reuse
     target = WORK/"output"/f"PCSG01042-{BUILD}.zip"
     tool = Path("D:/Games/xdelta.exe")

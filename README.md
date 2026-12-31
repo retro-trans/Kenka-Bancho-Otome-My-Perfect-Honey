@@ -19,38 +19,45 @@ A test on a real Vita would help most. See [Status](#status) for what still need
 
 ## Play it
 
-**There is no download yet.** The current build, 0.1.57, is a local test build. It covers:
+**[Download v0.8.0](https://github.com/retro-trans/Kenka-Bancho-Otome-My-Perfect-Honey/releases/tag/v0.8.0)**, the first public release. It covers:
 
 - All 34,245 lines of story text and 50 choices, including every route.
 - Menus, settings, battle text, 180 taunt cards and the text in pictures.
-- The opening, the six endings with their credits, and English subtitles for the bonus episode.
+- The opening movie, the credits of all six endings, and English subtitles for the bonus episode.
 - In Vita3K, an English keyboard on the name screen, with names of up to 12 characters.
 
 Voices, the manual and the trophies stay in Japanese.
 
+The translation is made by machine and no human has proofread it yet. It has only been tested in the Vita3K emulator.
+
 ### Apply
 
-These steps are for the first release. The patch is a set of 37 xdelta files for a decrypted copy of the game, not for the PKG itself.
+You need the original Japanese PKG and its matching licence (`work.bin` or `.rif`) from your own copy.
+[How to get work.bin](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/VITA_WORK_BIN.md) (use the folder `PCSG01042`).
 
-| Platform | Edition | Required input | Patch |
-| --- | --- | --- | --- |
-| PS Vita | PCSG01042, version 01.02, no update or DLC | decrypted files from your own copy | not published yet |
+| Required input | Size | SHA-256 |
+| --- | --- | --- |
+| Japanese PKG, PCSG01042 v01.02 | 1,707,004,384 bytes | `667e84fa2775075790e830cb0d752ae8cf9febb3e85640dfae4c1bcb1c35434a` |
 
-1. Copy the decrypted game folder and work on the copy.
-2. Apply each delta to the file with the same path. The package README lists the SHA-256 of every file before and after.
+**Vita3K, with Retro Trans (Windows):**
 
-   ```sh
-   xdelta3 -d -s original/archive.psarc archive.psarc.xdelta patched/archive.psarc
-   ```
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic** and click **Refresh catalog**.
+2. Select your PKG and licence, choose a new file name and click **Patch**. Keep 10 GB free.
+3. In Vita3K, choose **File > Install .pkg** and select the English PKG and the same licence.
+4. For the English keyboard and longer names, unzip `Kenka-Bancho-Otome-My-Perfect-Honey-English-v0.8.0-name-entry.zip` and copy
+   `PCSG01042.psv` to the `cheats` folder in your Vita3K data folder. It needs a Vita3K build with the **Cheats** menu.
+5. For English ending credits and bonus episode subtitles, unzip `Kenka-Bancho-Otome-My-Perfect-Honey-English-v0.8.0-movie-pack.zip` and follow its
+   README. These seven movies are too large for Retro Trans.
 
-3. In Vita3K, copy `vita3k/PCSG01042.psv` to the `cheats` folder in the emulator's data folder and leave **Enable cheats** on. This adds the
-   English keyboard and longer names. It needs a Vita3K build that reads `.psv` cheat files.
+**By hand:** select `Kenka-Bancho-Otome-My-Perfect-Honey-English-v0.8.0-Vita-PKG-patches.zip` under **Local patch** on the **Vita** tab of Retro
+Trans. Or patch the 37 files of a decrypted copy with xdelta3 and `Kenka-Bancho-Otome-My-Perfect-Honey-English-v0.8.0-file-patches.zip`. Its README
+lists the checksums, and it includes the name entry file.
 
-**Real Vita:** never tested. Do not use the cheat file there, because its addresses only fit Vita3K. Without it, names have up to four
+**Real Vita:** never tested. Do not use the name entry file there, because its addresses only fit Vita3K. Without it, names have up to four
 characters, and the default name and time of day in the save list stay in Japanese. See the [hardware notes](docs/debug_tools.md#hardware-scope).
 
-**Saves:** keep a copy first. Saves from older English builds load, and keep the text they were saved with. Saves from the unpatched game have
-not been tested.
+**Saves:** keep a copy first. Saves from older English builds load, and keep the text they were saved with. Saves from the Japanese version
+have not been tested.
 
 ## Translate it
 

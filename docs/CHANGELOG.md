@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-31
+- First public release. The 37 patched game files are identical to 0.1.57.
+- Added tools/release.py, which packs the patches for Retro Trans, the movie pack, the name entry file and the release records.
+
 ## 0.1.57 - 2026-12-31
 - Fixed long dialogue boxes going blank once all their text was shown. The game could only draw 100 characters per box, and about 1,040 English boxes are longer. The limit is now 200, and the build audit checks it.
 
