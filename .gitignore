@@ -1,0 +1,31 @@
+# Game files, licences, saves and local builds
+/incoming/
+/work/emulator/
+/work/qa/
+/work/output/
+/work/source/
+/work/playtests/
+*.bin
+*.pkg
+*.rif
+*.suprx
+*.xdelta
+*.zip
+/tools/*.zrif.txt
+/tools/*.notes.txt
+/tools/zrif_decode.py
+
+# Captures from the game. Only the UI maps are shared.
+/work/ui/*
+!/work/ui/*.json
+*.log
+
+# Working translations hold Japanese text. Only *.en.json and the English cue sheet are shared.
+/work/translation/**/*
+!/work/translation/**/
+!/work/translation/**/*.en.json
+!/work/translation/en/episode.tsv
+
+__pycache__/
+*.pyc
+/.claude/

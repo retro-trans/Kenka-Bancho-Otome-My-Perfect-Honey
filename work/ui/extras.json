@@ -1,0 +1,162 @@
+[
+  {
+    "id": "extra_si-n_on",
+    "en": "Replay",
+    "center": [
+      134,
+      87
+    ]
+  },
+  {
+    "id": "extra_si-n_off",
+    "en": "Replay",
+    "center": [
+      405,
+      249
+    ]
+  },
+  {
+    "id": "extra_ongaku_on",
+    "en": "Music",
+    "center": [
+      643,
+      263
+    ]
+  },
+  {
+    "id": "extra_ongaku_off",
+    "en": "Music",
+    "center": [
+      643,
+      369
+    ]
+  },
+  {
+    "id": "extra_douga_on",
+    "en": "Movies",
+    "center": [
+      413,
+      353
+    ]
+  },
+  {
+    "id": "extra_douga_off",
+    "en": "Movies",
+    "center": [
+      880,
+      521
+    ]
+  },
+  {
+    "id": "extra_gazousyu_on",
+    "en": "Gallery",
+    "center": [
+      635,
+      505
+    ]
+  },
+  {
+    "id": "extra_gazousyu_off",
+    "en": "Gallery",
+    "center": [
+      400,
+      503
+    ]
+  },
+  {
+    "id": "scene_kyara_kon_on",
+    "en": "Konparu",
+    "center": [
+      435,
+      629
+    ]
+  },
+  {
+    "id": "scene_kyara_kon_off",
+    "en": "Konparu",
+    "center": [
+      54,
+      401
+    ]
+  },
+  {
+    "id": "scene_kyara_kira_on",
+    "en": "Rintaro Kira",
+    "center": [
+      182,
+      448
+    ]
+  },
+  {
+    "id": "scene_kyara_kira_off",
+    "en": "Rintaro Kira",
+    "center": [
+      309,
+      629
+    ]
+  },
+  {
+    "id": "scene_kyara_mira_on",
+    "en": "Yuta Mirako",
+    "center": [
+      54,
+      514
+    ]
+  },
+  {
+    "id": "scene_kyara_mira_off",
+    "en": "Yuta Mirako",
+    "center": [
+      183,
+      628
+    ]
+  },
+  {
+    "id": "scene_kyara_hou_on",
+    "en": "Houoh",
+    "center": [
+      308,
+      741
+    ]
+  },
+  {
+    "id": "scene_kyara_hou_off",
+    "en": "Houoh",
+    "center": [
+      54,
+      743
+    ]
+  },
+  {
+    "id": "scene_kyara_toto_on",
+    "en": "Totomaru",
+    "center": [
+      309,
+      854
+    ]
+  },
+  {
+    "id": "scene_kyara_toto_off",
+    "en": "Totomaru",
+    "center": [
+      411,
+      943
+    ]
+  },
+  {
+    "id": "scene_kyara_hoka_on",
+    "en": "Other",
+    "center": [
+      54,
+      628
+    ]
+  },
+  {
+    "id": "scene_kyara_hoka_off",
+    "en": "Other",
+    "center": [
+      438,
+      855
+    ]
+  }
+]

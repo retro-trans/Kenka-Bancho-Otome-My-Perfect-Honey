@@ -1,0 +1,182 @@
+[
+  {
+    "id": "01toto_text00_1",
+    "path_id": 1630,
+    "en": "Right there!"
+  },
+  {
+    "id": "01toto_text01_2",
+    "path_id": 2862,
+    "en": "You're wide open!"
+  },
+  {
+    "id": "01toto_text02_3",
+    "path_id": 3290,
+    "en": "This ends now!"
+  },
+  {
+    "id": "02konp_text00_1",
+    "path_id": 3001,
+    "en": "Too slow!"
+  },
+  {
+    "id": "02konp_text01_2",
+    "path_id": 1663,
+    "en": "Take this seriously!"
+  },
+  {
+    "id": "02konp_text02_3",
+    "path_id": 571,
+    "en": "Finishing blow!"
+  },
+  {
+    "id": "03kira_text00_1",
+    "path_id": 1621,
+    "en": "Too naive!"
+  },
+  {
+    "id": "03kira_text01_2",
+    "path_id": 775,
+    "en": "You can't dodge this!"
+  },
+  {
+    "id": "03kira_text02_3",
+    "path_id": 1212,
+    "en": "I'll end this!"
+  },
+  {
+    "id": "04mira_text00_1",
+    "path_id": 2943,
+    "en": "No getting away!"
+  },
+  {
+    "id": "04mira_text01_2",
+    "path_id": 364,
+    "en": "How many hits can you take?"
+  },
+  {
+    "id": "04mira_text02_3",
+    "path_id": 3023,
+    "en": "Brace yourself!"
+  },
+  {
+    "id": "05houo_text00_1",
+    "path_id": 1220,
+    "en": "Come at me!"
+  },
+  {
+    "id": "05houo_text01_2",
+    "path_id": 689,
+    "en": "Is that all?"
+  },
+  {
+    "id": "05houo_text02_3",
+    "path_id": 3065,
+    "en": "Let's go out with a bang!"
+  },
+  {
+    "id": "07hebi_text00_1",
+    "path_id": 1674,
+    "en": "Nice, nice!"
+  },
+  {
+    "id": "07hebi_text01_2",
+    "path_id": 2360,
+    "en": "Take that!"
+  },
+  {
+    "id": "07hebi_text02_3",
+    "path_id": 72,
+    "en": "You're so weak!"
+  },
+  {
+    "id": "21gakA_fd_text00_1",
+    "path_id": 2672,
+    "en": "Heh, I'm on a roll!"
+  },
+  {
+    "id": "21gakA_fd_text00_2",
+    "path_id": 1821,
+    "en": "Victory's mine!"
+  },
+  {
+    "id": "21gakA_fd_text00_3",
+    "path_id": 1979,
+    "en": "Give me more!"
+  },
+  {
+    "id": "22gakB_fd_text00_1",
+    "path_id": 940,
+    "en": "I'm doing pretty well!"
+  },
+  {
+    "id": "22gakB_fd_text00_2",
+    "path_id": 1085,
+    "en": "Is that all you've got?"
+  },
+  {
+    "id": "22gakB_fd_text00_3",
+    "path_id": 3761,
+    "en": "Not done yet!"
+  },
+  {
+    "id": "27sifB_fd_text00_1",
+    "path_id": 283,
+    "en": "Let's finish this!"
+  },
+  {
+    "id": "27sifB_fd_text00_2",
+    "path_id": 1614,
+    "en": "I'm on fire today!"
+  },
+  {
+    "id": "27sifB_fd_text00_3",
+    "path_id": 2590,
+    "en": "Don't let your guard down!"
+  },
+  {
+    "id": "27yakA_fd_text00_1",
+    "path_id": 1287,
+    "en": "Still wanna fight?"
+  },
+  {
+    "id": "27yakA_fd_text00_2",
+    "path_id": 1432,
+    "en": "Where's your spirit, huh?!"
+  },
+  {
+    "id": "27yakA_fd_text00_3",
+    "path_id": 3766,
+    "en": "Ready for a nap?"
+  },
+  {
+    "id": "99ichmir_fd_text00_1",
+    "path_id": 3729,
+    "en": "Don't give up yet!"
+  },
+  {
+    "id": "99ichmir_fd_text00_2",
+    "path_id": 3438,
+    "en": "Where's your energy?!"
+  },
+  {
+    "id": "99ichmir_fd_text00_3",
+    "path_id": 2781,
+    "en": "Hehe, here's more!"
+  },
+  {
+    "id": "99ichtot_fd_text00_1",
+    "path_id": 32,
+    "en": "Nice punching bag."
+  },
+  {
+    "id": "99ichtot_fd_text00_2",
+    "path_id": 2012,
+    "en": "You just won't quit."
+  },
+  {
+    "id": "99ichtot_fd_text00_3",
+    "path_id": 2744,
+    "en": "Heh, won't fight back?!"
+  }
+]

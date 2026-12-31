@@ -1,0 +1,470 @@
+{
+  "game": "PCSG01042",
+  "language": "en",
+  "status": "My Honey. Shared spellings from PCSG00829 and PCSG01241. Roles follow the current route.",
+  "references": {
+    "sequel": "https://www.spike-chunsoft.co.jp/news/4259/",
+    "profiles": "https://www.spike-chunsoft.co.jp/news/43766/",
+    "support": "https://www.spike-chunsoft.co.jp/news/3629/",
+    "seniors": "https://www.spike-chunsoft.co.jp/news/3155/",
+    "cast": "https://honeysanime.com/kenka-banchou-otome-girl-beats-boys/",
+    "reading": "https://note.com/xx__amu10x/n/n33154c9e3511?hl=en",
+    "story": "https://www.kenkabancho-otome.com/mh/story/",
+    "review": "https://www.gamer.ne.jp/news/201605180003/",
+    "vocal": "PCSG01042 scenario speaker labels and voice IDs",
+    "first": "PCSG00829 project glossary, provisional readings",
+    "anime": "https://kbo-anime.com/character/"
+  },
+  "policy": {
+    "names": "Given name first. Preserve the speaker's choice of family name, given name or nickname. Keep player-entered names as tokens.",
+    "identity": "Hikaru can refer to Hinako at school. Check the speaker's knowledge in the scene. Never swap the twins' names globally.",
+    "address": "Keep -san, -kun, -chan and senpai when they convey rank or closeness. Track changes across scenes.",
+    "nicknames": "An empty array means no nickname confirmed. The two Kiras need separate speaker IDs.",
+    "mechanics": "Keep one-on-one and group combat distinct. Preserve button order and separate taunt fragments."
+  },
+  "characters": [
+    {
+      "jp": "中山ひなこ",
+      "en": "Hinako Nakayama",
+      "gender": "female",
+      "role": "First-year student in UFN. Second-year student in Totomaru’s story.",
+      "voice": "Earnest and attached to her friends. Comfortable fighting for them.",
+      "nicknames": [],
+      "refs": [
+        "sequel",
+        "cast",
+        "profiles"
+      ]
+    },
+    {
+      "jp": "箕輪斗々丸",
+      "en": "Totomaru Minowa",
+      "gender": "male",
+      "role": "Shishiku classmate and karate fighter",
+      "voice": "Friendly, blunt and fiercely loyal.",
+      "nicknames": [],
+      "refs": [
+        "sequel",
+        "cast",
+        "profiles"
+      ]
+    },
+    {
+      "jp": "金春貴之",
+      "en": "Takayuki Konparu",
+      "gender": "male",
+      "role": "Shishiku martial artist",
+      "voice": "Disciplined, direct and serious about training.",
+      "nicknames": [],
+      "refs": [
+        "sequel",
+        "cast",
+        "profiles"
+      ]
+    },
+    {
+      "jp": "吉良麟太郎",
+      "en": "Rintaro Kira",
+      "gender": "male",
+      "role": "Shishiku boxer",
+      "voice": "Quiet and protective. Hates being called Kirarin.",
+      "nicknames": [
+        {
+          "jp": "キラリン",
+          "en": "Kirarin"
+        }
+      ],
+      "refs": [
+        "seniors",
+        "profiles",
+        "cast"
+      ]
+    },
+    {
+      "jp": "未良子裕太",
+      "en": "Yuta Mirako",
+      "gender": "male",
+      "role": "Idol and kickboxer",
+      "voice": "Flirtatious and familiar, evasive about anything personal.",
+      "nicknames": [],
+      "refs": [
+        "seniors",
+        "profiles",
+        "cast"
+      ]
+    },
+    {
+      "jp": "鬼ヶ島鳳凰",
+      "en": "Houoh Onigashima",
+      "gender": "male",
+      "role": "Shishiku champion",
+      "voice": "Easygoing, protective of the underdog.",
+      "nicknames": [],
+      "refs": [
+        "sequel",
+        "profiles",
+        "cast"
+      ]
+    },
+    {
+      "jp": "鬼ヶ島ひかる",
+      "en": "Hikaru Onigashima",
+      "gender": "male",
+      "role": "Hinako's older twin, attending the girls' school in her place",
+      "voice": "Scheming and delighted with the arrangement.",
+      "nicknames": [],
+      "refs": [
+        "support",
+        "cast"
+      ]
+    },
+    {
+      "jp": "坂口春生",
+      "en": "Haruo Sakaguchi",
+      "gender": "male",
+      "role": "Onigashima underboss and Hikaru's caretaker",
+      "voice": "Extravagantly devoted to Hikaru. Knows about the switch.",
+      "nicknames": [],
+      "refs": [
+        "support",
+        "profiles",
+        "cast"
+      ]
+    },
+    {
+      "jp": "吉良希",
+      "en": "Nozomi Kira",
+      "gender": "male",
+      "role": "First-year student and Rintaro's younger brother by upbringing",
+      "voice": "Reluctant to duel Tenma. Resents being left behind.",
+      "nicknames": [],
+      "refs": [
+        "support",
+        "reading"
+      ],
+      "check": "Confirm the given name against the Vita voice or furigana."
+    },
+    {
+      "jp": "蛇川宗男",
+      "en": "Muneo Hebikawa",
+      "gender": "male",
+      "role": "Shishiku student",
+      "voice": "Schemer, quick to tease or defend himself.",
+      "nicknames": [
+        {
+          "jp": "蛇男",
+          "en": "Snake"
+        }
+      ],
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "jp": "鬼ヶ島勇",
+      "en": "Isamu Onigashima",
+      "gender": "male",
+      "role": "Head of the family and father of the twins",
+      "voice": "Protective of his daughter, blunt with Houoh.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "金春由加",
+      "en": "Yuka Konparu",
+      "gender": "female",
+      "role": "Takayuki’s younger sister",
+      "voice": "Follows trends and likes to explain them.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "金春友子",
+      "en": "Tomoko Konparu",
+      "gender": "female",
+      "role": "Takayuki’s younger sister",
+      "voice": "Youngest sister.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "金春実",
+      "en": "Minoru Konparu",
+      "gender": "male",
+      "role": "Third son of the Konparu family",
+      "voice": "Polite, easily embarrassed.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "金春正",
+      "en": "Tadashi Konparu",
+      "gender": "male",
+      "role": "Takayuki’s younger brother",
+      "voice": "Direct with his siblings.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "モモ",
+      "en": "Momo",
+      "gender": "female",
+      "role": "Kotobuki classmate",
+      "voice": "Enthusiastic about handsome guys.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "アンズ",
+      "en": "Anzu",
+      "gender": "female",
+      "role": "Kotobuki classmate",
+      "voice": "Teases her friends about their interests.",
+      "nicknames": [],
+      "refs": [
+        "vocal",
+        "first"
+      ]
+    },
+    {
+      "jp": "山本龍夫",
+      "en": "Tatsuo Yamamoto",
+      "gender": "male",
+      "role": "Totomaru’s former friend",
+      "voice": "Referenced in the conversation at the shrine.",
+      "nicknames": [],
+      "refs": [
+        "first"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "jp": "喧嘩番長 乙女 完全無欠のマイハニー",
+      "en": "Kenka Bancho Otome: My Perfect Honey",
+      "context": "Title screen 0005",
+      "refs": [
+        "story"
+      ]
+    },
+    {
+      "jp": "獅子吼学園",
+      "en": "Shishiku Academy",
+      "context": "Use Shishiku for the short form.",
+      "refs": [
+        "sequel",
+        "cast"
+      ]
+    },
+    {
+      "jp": "鬼ヶ島組",
+      "en": "Onigashima Family",
+      "context": "Yakuza organization",
+      "refs": [
+        "support"
+      ]
+    },
+    {
+      "jp": "若頭",
+      "en": "underboss",
+      "context": "Sakaguchi's rank",
+      "refs": [
+        "support"
+      ]
+    },
+    {
+      "jp": "琴吹女子校",
+      "en": "Kotobuki Girls’ School",
+      "context": "Totomaru route",
+      "refs": [
+        "story"
+      ]
+    },
+    {
+      "jp": "アフターラブストーリー",
+      "en": "After Love Story",
+      "context": "Route menu",
+      "refs": [
+        "story"
+      ]
+    },
+    {
+      "jp": "アルティメットファイティング夏合宿",
+      "en": "Ultimate Fighting Summer Camp",
+      "context": "UFN",
+      "refs": [
+        "story"
+      ]
+    },
+    {
+      "jp": "鈴風",
+      "en": "Suzukaze",
+      "context": "Children’s home. Hinako and Rintaro lived there together briefly.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "恨島組",
+      "en": "Uramishima Family",
+      "context": "Rival organization. Follows the second game’s glossary.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "喫茶ラブダチ",
+      "en": "Cafe Love Dachi",
+      "context": "Cafe associated with the twins’ photo.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "フロブル",
+      "en": "From blue To green",
+      "context": "Mirako’s idol group.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "立里恭弥",
+      "en": "Kyoya Tatesato",
+      "context": "Idol group. Provisional reading from PCSG00829.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "坂浦アラタ",
+      "en": "Arata Sakaura",
+      "context": "Idol group. Provisional reading.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "静木ユヅル",
+      "en": "Yuzuru Shizuki",
+      "context": "Idol group. Provisional reading.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "無竹優斗",
+      "en": "Yuto Mutake",
+      "context": "Idol group. Provisional reading.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "牧田要",
+      "en": "Makita",
+      "context": "Use surname only. The given name differs from the earlier project.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "勝守り",
+      "en": "victory charm",
+      "context": "Matching charms in Totomaru’s route.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "セパタクロー",
+      "en": "sepak takraw",
+      "context": "UFN club sport. A team is a regu.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "姫爺城",
+      "en": "Himejii Castle",
+      "context": "Fictional castle in the beach scene.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "獅子吼ヶ原",
+      "en": "Shishikugahara",
+      "context": "Mock battle at the beach.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "キラリン",
+      "en": "Kirarin",
+      "context": "Hikaru’s nickname for Rintaro.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "蛇男",
+      "en": "Snake",
+      "context": "Nickname for Hebikawa.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "綾成",
+      "en": "Ayanari",
+      "context": "City. Station sign and route dialogue.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "シロクマート",
+      "en": "Shirokumart",
+      "context": "Convenience store. Match the English lettering on the door.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "菫組",
+      "en": "Class Sumire",
+      "context": "First-year homeroom in the bonus episode.",
+      "refs": [
+        "vocal"
+      ]
+    },
+    {
+      "jp": "タイマン",
+      "en": "one-on-one fight",
+      "context": "Bonus anime. Keep the Japanese term on the definition card.",
+      "refs": [
+        "vocal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "gallery_Other",
+    "offset": 9437184,
+    "box": [
+      133,
+      282,
+      247,
+      302
+    ],
+    "en": "Other"
+  },
+  {
+    "id": "gallery_Yuta Mirako",
+    "offset": 9873184,
+    "box": [
+      133,
+      282,
+      247,
+      302
+    ],
+    "en": "Yuta Mirako"
+  },
+  {
+    "id": "gallery_Totomaru Minowa",
+    "offset": 10616752,
+    "box": [
+      133,
+      282,
+      247,
+      302
+    ],
+    "en": "Totomaru Minowa"
+  },
+  {
+    "id": "gallery_Takayuki Konparu",
+    "offset": 11052752,
+    "box": [
+      133,
+      282,
+      247,
+      302
+    ],
+    "en": "Takayuki Konparu"
+  },
+  {
+    "id": "gallery_Rintaro Kira",
+    "offset": 13577712,
+    "box": [
+      133,
+      282,
+      247,
+      302
+    ],
+    "en": "Rintaro Kira"
+  },
+  {
+    "id": "gallery_Houoh Onigashima",
+    "offset": 14013712,
+    "box": [
+      133,
+      282,
+      247,
+      302
+    ],
+    "en": "Houoh Onigashima"
+  },
+  {
+    "id": "gallery_stamp",
+    "box": [
+      154,
+      168,
+      250,
+      264
+    ],
+    "en": "Shishiku Academy"
+  },
+  {
+    "id": "gallery_title",
+    "offset": 11488752,
+    "box": [
+      5,
+      23,
+      115,
+      87
+    ],
+    "en": "Gallery"
+  },
+  {
+    "id": "gallery_controls",
+    "offset": 10309184,
+    "box": [
+      62,
+      47,
+      755,
+      85
+    ],
+    "en": "L / R Image, O Variant, Triangle Replay, Square Hide, X Back"
+  }
+]

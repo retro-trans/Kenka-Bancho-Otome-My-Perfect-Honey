@@ -1,0 +1,272 @@
+[
+  {
+    "id": "us:000115",
+    "source_sha256": "7dcf4e07e2f2edf687d42fb8ffcfced28c4cfe87ac05c3cecd35c7ac61fbb96e",
+    "en": "",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0017c9",
+    "source_sha256": "351d1ae5eb3aad1c431cd40862fcb9503e746a69026ea409145ec4415ac1a3bd",
+    "en": "Opt",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002acb",
+    "source_sha256": "66ccde1955957a067776c6b9ca8d473eed6a8c995a24e301a49257ca572e1572",
+    "en": "Quick save?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002ae5",
+    "source_sha256": "628c7f48f0ab1c785597ee3847a67c1c250f6f72cc1e2e203123ce5667d58ed7",
+    "en": "Quick load?\nUnsaved data lost!",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002b25",
+    "source_sha256": "43987aa36b4fd2b23f158b3dcde21cc3d200786bdb0bf097650c3ddf5b4b513f",
+    "en": "Skip to choice?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002b47",
+    "source_sha256": "19fc4186dbf4e016dbe0b5142f0af5b3a08ba9e44028e7e4ddfbad5c30b50127",
+    "en": "Jump",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002c61",
+    "source_sha256": "e216fd09a390ae8ad20cc7dfa67b2e598e08e7f6a5bbf192ad13ae6a65412067",
+    "en": "Back to title?\nSave first to continue later.",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002ccb",
+    "source_sha256": "faf25814bf5e8502580f2d86d9b76faf01e0c7eb366f2430704dbce6fadcea49",
+    "en": "Back to title?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002d05",
+    "source_sha256": "94e2d0eb0f8a1b86ad77106bc0f8508f0741044c5aef30f1a1810c052ab742ec",
+    "en": "Back to gallery?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:002d2b",
+    "source_sha256": "0c5334d3a4a8d06483bd921bd91e66cd986db15ae0436641290493c56771fc84",
+    "en": "Back to replay?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0036c3",
+    "source_sha256": "44d615695c89cdcca49a269e2c43afbd353ca2a241da52ead65fe9afad670ee5",
+    "en": "Rewind to selected scene?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:003723",
+    "source_sha256": "13b2f80327fd94ff001cab28b2acde3c5e63f7072cfc0e34cc6ebdec0d76fd32",
+    "en": "Play this CG scene?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:003859",
+    "source_sha256": "e81fd4278140f5dae0206e4daab040aa05cb13ee5f8d8d5dae5aaf04f55a621a",
+    "en": "Reset all?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:003871",
+    "source_sha256": "f481df37675b2f6ca13ebc012d5dba73d4086730daaa17b069a98f5ab26dd51e",
+    "en": "Apply changes?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:003897",
+    "source_sha256": "b09f55a1aedcd5b15e2ad13258d6670a049dec71f91d5fa86ebf086a922b5c2f",
+    "en": "Discard unsaved settings?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0043d3",
+    "source_sha256": "7f67cd3b8bed1ecdfec4b591cdbacd9a51b47615b70e64cfcbe02e5417f51790",
+    "en": "Trophy check...",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0044a7",
+    "source_sha256": "9789714317c127a353d03524d0941720ea73517a36d77f6489d53a01bdc68bb3",
+    "en": "A",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0044d3",
+    "source_sha256": "a8df40502f55bec88b322778cfdb94c2b649d34ecf6b9107d28f318eded5af97",
+    "en": "1",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0044f7",
+    "source_sha256": "941a6b78f2fff3156a9e3704f55050d22ad874beef480cc79b6e5d22480c64ff",
+    "en": "&",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:00460b",
+    "source_sha256": "6aead62c678cd3442537566a309b20e7a14f9085af8db8306fc1413910923e93",
+    "en": "Use ",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004615",
+    "source_sha256": "72e962b658474c982a2ecf67a161f10095c893ab7057369bfb470c01bf1bb4c2",
+    "en": "?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004a2d",
+    "source_sha256": "51c1940db8351908bdac1e023190826d3e72ff9e9a3bd808d75862234b56df89",
+    "en": "Start this story?",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004ccd",
+    "source_sha256": "6267cfb5400707589993d810877394a15d22c04a78a2c39b89cec65c6ba47c36",
+    "en": "Replay bonus\nToto & Konparu",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004d2b",
+    "source_sha256": "09214b7e42404d544c613d5d978a983a20cdd5971723a3b8bf4649fbf778ea0c",
+    "en": "Replay bonus\nKira & Mirako",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004d89",
+    "source_sha256": "530729adbf707a43af0cd4a0651bdbbb0ab900d12e8f444b84a77e7b3d60aa1e",
+    "en": "Replay bonus\nHouoh & Saka",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004de5",
+    "source_sha256": "5d45744cb161d04919de51979945d3ca23e08ede5c43a1a3f1924f8231e424e6",
+    "en": "Replay bonus\nHikaru & Saka",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:004e21",
+    "source_sha256": "d250293239c56d40146952c41ac57613a64f002f460e3585a7efdfc1737d50e6",
+    "en": "Gallery CG unlocked!",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:005109",
+    "source_sha256": "f7227226abe5d901d91123f690b25c585bad016a12ad08329cd0d6151c3c63d5",
+    "en": "KBO: Perfect Honey",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0052cd",
+    "source_sha256": "854d13e4614bcc9ccbed95ca266bdf9e90be67d8b787a593f479b7b080075336",
+    "en": "Saving data...",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0052ef",
+    "source_sha256": "04648e2741b4820f3be94906b15c59c855a1155b2b3eb7cbf4c23dedf5d32b5c",
+    "en": "System save error",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:005315",
+    "source_sha256": "c299d4c32ef2ee1e0e505c4f36b7225a9b72c4a9dfeadb6a6bde9d7710021d84",
+    "en": "Loading data...",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:005339",
+    "source_sha256": "8798bf81aa037a86745ec4d9b42663e3c9a9aed4592773dc27f8d9c4ec8bc204",
+    "en": "System load error",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0053bb",
+    "source_sha256": "2303c317e6e9814e0163db48d49063853a7513ff5289652e03864d7a70e3462a",
+    "en": "Noon",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0053f3",
+    "source_sha256": "bd3254ab80e23ec3d9a6547190bcf53e19496bfdde4058542ccadcda8c6bebd0",
+    "en": "Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:00542b",
+    "source_sha256": "4ea46a2eae28c616a85a05fbe4a6db08b4a2c7a80b9c7c94dec3352e2a01ecaf",
+    "en": "Kira",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:005463",
+    "source_sha256": "ed4c8608a4c8dceeb8db30d2883087ce0786d716d1bdc24177015b7b9eb95f38",
+    "en": "Mirako",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:00549b",
+    "source_sha256": "7437008191cfd6870447b3c38c328e4cc40a80881bc2a3534eba36c06da25d46",
+    "en": "Houoh",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0054a7",
+    "source_sha256": "c8e94e8b043a7481f746904278983e8e471aadf99fa9364bdb164bbda8791fb1",
+    "en": "UFN",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0054b9",
+    "source_sha256": "1625179badc027f0d0a26df9da3d4ae1be4483cc0a9365e54faab22fbe250055",
+    "en": "/",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0054bd",
+    "source_sha256": "453e841e7da3d1892f6ba1331c3240477bd22585c50e8c1bf643801d2f1aeab7",
+    "en": " ",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0045a5",
+    "source_sha256": "e8fa1cb4ba93c29dcb2cdbe0f705e3deb983593b2b7ae23e8ffaf0f3a916070e",
+    "en": "<color=#000000>",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:00518b",
+    "source_sha256": "41d3d2e7e316d6f7b40ffe3320dbda01a3aea72e11b8cce07144c1f3d0fb733c",
+    "en": "Hinako",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0051a9",
+    "source_sha256": "f341e2787dc3a24f53b57ccce53f21ad3f12d13a9f52b7a268c5480cbf399889",
+    "en": "Morning",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0051b9",
+    "source_sha256": "46c4ecb6fc845d2c0956238c76361a035fd104e582c406d64c15c14ecbe2945f",
+    "en": "Evening",
+    "stage": "proofread"
+  },
+  {
+    "id": "us:0051c9",
+    "source_sha256": "8e3a4b4cd0b68f85a78fc28db8e88276cb072aa64d7d4e5f1e0790f8a9d4c4a7",
+    "en": "Nakayama ",
+    "stage": "proofread"
+  }
+]

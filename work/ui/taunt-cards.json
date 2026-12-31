@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "T01_01",
+    "path_id": 1540,
+    "en": "Quit acting so tough! Got it?!",
+    "size": 78
+  },
+  {
+    "id": "T01_02",
+    "path_id": 511,
+    "en": "You wanna get hurt that bad?",
+    "size": 78
+  },
+  {
+    "id": "T01_03",
+    "path_id": 230,
+    "en": "I'll settle this right now!",
+    "size": 78
+  },
+  {
+    "id": "T01_04",
+    "path_id": 1584,
+    "en": "Don't ever show me that face again!",
+    "size": 78
+  },
+  {
+    "id": "T01_05",
+    "path_id": 2700,
+    "en": "Get over here and fight!",
+    "size": 78
+  },
+  {
+    "id": "T01_06",
+    "path_id": 1587,
+    "en": "I'll shut your mouth right now!",
+    "size": 78
+  },
+  {
+    "id": "T01_07",
+    "path_id": 294,
+    "en": "Save your sleep talk for bedtime!",
+    "size": 78
+  },
+  {
+    "id": "T01_08",
+    "path_id": 1386,
+    "en": "I'll make you regret this soon.",
+    "size": 78
+  },
+  {
+    "id": "T01_09",
+    "path_id": 2109,
+    "en": "Don't talk down to me like that!",
+    "size": 78
+  },
+  {
+    "id": "T01_10",
+    "path_id": 2653,
+    "en": "Don't pull that stupid crap.",
+    "size": 78
+  },
+  {
+    "id": "T01_11",
+    "path_id": 1370,
+    "en": "Grit your teeth, damn it!",
+    "size": 78
+  },
+  {
+    "id": "T01_12",
+    "path_id": 146,
+    "en": "Quit talking shit!",
+    "size": 78
+  },
+  {
+    "id": "T01_13",
+    "path_id": 988,
+    "en": "I'll drop you in a second.",
+    "size": 78
+  },
+  {
+    "id": "T01_14",
+    "path_id": 2026,
+    "en": "Quit staring at me!",
+    "size": 78
+  },
+  {
+    "id": "T01_15",
+    "path_id": 3144,
+    "en": "Do you even know who I am?",
+    "size": 78
+  },
+  {
+    "id": "T01_16",
+    "path_id": 627,
+    "en": "Quit messing with me!",
+    "size": 78
+  },
+  {
+    "id": "T01_17",
+    "path_id": 909,
+    "en": "I'll finish you with one punch.",
+    "size": 78
+  },
+  {
+    "id": "T01_18",
+    "path_id": 858,
+    "en": "You must want to embarrass yourself.",
+    "size": 72
+  },
+  {
+    "id": "T01_19",
+    "path_id": 2327,
+    "en": "I'll take that fight full force.",
+    "size": 78
+  },
+  {
+    "id": "T01_20",
+    "path_id": 1127,
+    "en": "I'll crush you right now!",
+    "size": 78
+  },
+  {
+    "id": "T02_01",
+    "path_id": 3760,
+    "en": "I'll show you what real terror feels like.",
+    "size": 74
+  },
+  {
+    "id": "T02_02",
+    "path_id": 3722,
+    "en": "Save your sleep talking for bedtime.",
+    "size": 74
+  },
+  {
+    "id": "T02_03",
+    "path_id": 61,
+    "en": "Don't judge by looks, okay?",
+    "size": 78
+  },
+  {
+    "id": "T02_04",
+    "path_id": 2588,
+    "en": "You're not worth my time.",
+    "size": 78
+  },
+  {
+    "id": "T02_05",
+    "path_id": 926,
+    "en": "Try struggling for your life.",
+    "size": 78
+  },
+  {
+    "id": "T02_06",
+    "path_id": 1221,
+    "en": "I'll knock you flat, so come on.",
+    "size": 78
+  },
+  {
+    "id": "T02_07",
+    "path_id": 1521,
+    "en": "Don't get too cocky.",
+    "size": 78
+  },
+  {
+    "id": "T02_08",
+    "path_id": 2612,
+    "en": "How can you show your face and say that?",
+    "size": 70
+  },
+  {
+    "id": "T02_09",
+    "path_id": 341,
+    "en": "Don't make me angry.",
+    "size": 78
+  },
+  {
+    "id": "T02_10",
+    "path_id": 2349,
+    "en": "Even your stance looks weak.",
+    "size": 78
+  },
+  {
+    "id": "T02_11",
+    "path_id": 3193,
+    "en": "You're the one who'll get beaten up.",
+    "size": 78
+  },
+  {
+    "id": "T02_12",
+    "path_id": 3611,
+    "en": "If you're running away, now's your chance.",
+    "size": 72
+  },
+  {
+    "id": "T02_13",
+    "path_id": 3323,
+    "en": "Are you serious about fighting?",
+    "size": 78
+  },
+  {
+    "id": "T02_14",
+    "path_id": 1913,
+    "en": "I'll prove how strong I am.",
+    "size": 78
+  },
+  {
+    "id": "T02_15",
+    "path_id": 1504,
+    "en": "Don't regret picking a fight with me.",
+    "size": 78
+  },
+  {
+    "id": "T02_16",
+    "path_id": 1775,
+    "en": "You think you can win like that?",
+    "size": 78
+  },
+  {
+    "id": "T02_17",
+    "path_id": 2607,
+    "en": "Who do you think you're talking to?",
+    "size": 78
+  },
+  {
+    "id": "T02_18",
+    "path_id": 1641,
+    "en": "I won't listen to your whining.",
+    "size": 78
+  },
+  {
+    "id": "T02_19",
+    "path_id": 1031,
+    "en": "You'll learn just how weak you are.",
+    "size": 78
+  },
+  {
+    "id": "T02_20",
+    "path_id": 3170,
+    "en": "Let's see how long you last.",
+    "size": 78
+  },
+  {
+    "id": "T03_01",
+    "path_id": 3800,
+    "en": "Let's see what you've got. Show me.",
+    "size": 78
+  },
+  {
+    "id": "T03_02",
+    "path_id": 1188,
+    "en": "I'll teach you the basics of fighting.",
+    "size": 78
+  },
+  {
+    "id": "T03_03",
+    "path_id": 2669,
+    "en": "Come at me if you think you can win.",
+    "size": 78
+  },
+  {
+    "id": "T03_04",
+    "path_id": 2149,
+    "en": "I'll show you the gap between us.",
+    "size": 78
+  },
+  {
+    "id": "T03_05",
+    "path_id": 3373,
+    "en": "I'll beat that rotten attitude out of you.",
+    "size": 74
+  },
+  {
+    "id": "T03_06",
+    "path_id": 3607,
+    "en": "You're nowhere near strong enough.",
+    "size": 78
+  },
+  {
+    "id": "T03_07",
+    "path_id": 3777,
+    "en": "It's pathetic to struggle in vain.",
+    "size": 78
+  },
+  {
+    "id": "T03_08",
+    "path_id": 1155,
+    "en": "Show me how strong you are.",
+    "size": 78
+  },
+  {
+    "id": "T03_09",
+    "path_id": 297,
+    "en": "Come at me from any direction.",
+    "size": 78
+  },
+  {
+    "id": "T03_10",
+    "path_id": 467,
+    "en": "Today I'll teach you some manners.",
+    "size": 78
+  },
+  {
+    "id": "T03_11",
+    "path_id": 1700,
+    "en": "I'm more than enough for you.",
+    "size": 78
+  },
+  {
+    "id": "T03_12",
+    "path_id": 3509,
+    "en": "How about calming down a little?",
+    "size": 78
+  },
+  {
+    "id": "T03_13",
+    "path_id": 1216,
+    "en": "Try a lower stance.",
+    "size": 78
+  },
+  {
+    "id": "T03_14",
+    "path_id": 1520,
+    "en": "Let's see how good you are.",
+    "size": 78
+  },
+  {
+    "id": "T03_15",
+    "path_id": 1816,
+    "en": "Come at me already!",
+    "size": 78
+  },
+  {
+    "id": "T03_16",
+    "path_id": 1680,
+    "en": "If you can do it, then try!",
+    "size": 78
+  },
+  {
+    "id": "T03_17",
+    "path_id": 918,
+    "en": "Can you fight with so little nerve?",
+    "size": 78
+  },
+  {
+    "id": "T03_18",
+    "path_id": 1190,
+    "en": "You can't win on momentum alone.",
+    "size": 78
+  },
+  {
+    "id": "T03_19",
+    "path_id": 603,
+    "en": "If you want a fight, go all out!",
+    "size": 78
+  },
+  {
+    "id": "T03_20",
+    "path_id": 2430,
+    "en": "Let your guard down and you'll get hurt.",
+    "size": 74
+  },
+  {
+    "id": "T04_01",
+    "path_id": 347,
+    "en": "I'll show you how to use your fists!",
+    "size": 78
+  },
+  {
+    "id": "T04_02",
+    "path_id": 2328,
+    "en": "You can't stop me!",
+    "size": 78
+  },
+  {
+    "id": "T04_03",
+    "path_id": 3523,
+    "en": "I'll bet everything on this fist.",
+    "size": 78
+  },
+  {
+    "id": "T04_04",
+    "path_id": 3091,
+    "en": "I'll show you a real fight!",
+    "size": 78
+  },
+  {
+    "id": "T04_05",
+    "path_id": 1993,
+    "en": "Cheap taunts are a bad idea.",
+    "size": 78
+  },
+  {
+    "id": "T04_06",
+    "path_id": 3542,
+    "en": "There's no turning back now!",
+    "size": 78
+  },
+  {
+    "id": "T04_07",
+    "path_id": 2025,
+    "en": "You'd better brace yourself now!",
+    "size": 78
+  },
+  {
+    "id": "T04_08",
+    "path_id": 1389,
+    "en": "You know how to stand your ground.",
+    "size": 74
+  },
+  {
+    "id": "T04_09",
+    "path_id": 1227,
+    "en": "Quit talking and fight!",
+    "size": 78
+  },
+  {
+    "id": "T04_10",
+    "path_id": 2043,
+    "en": "I'm here to win this fight!",
+    "size": 78
+  },
+  {
+    "id": "T04_11",
+    "path_id": 409,
+    "en": "From here, it's a clash of fists!",
+    "size": 78
+  },
+  {
+    "id": "T04_12",
+    "path_id": 2594,
+    "en": "You're facing me right now!",
+    "size": 78
+  },
+  {
+    "id": "T04_13",
+    "path_id": 2621,
+    "en": "Let's settle this once and for all!",
+    "size": 78
+  },
+  {
+    "id": "T04_14",
+    "path_id": 993,
+    "en": "Let me through, will you?",
+    "size": 78
+  },
+  {
+    "id": "T04_15",
+    "path_id": 895,
+    "en": "It's time for a fight right now!",
+    "size": 78
+  },
+  {
+    "id": "T04_16",
+    "path_id": 550,
+    "en": "Are you ready to fight me?",
+    "size": 78
+  },
+  {
+    "id": "T04_17",
+    "path_id": 3108,
+    "en": "Time to let our fists do the talking!",
+    "size": 78
+  },
+  {
+    "id": "T04_18",
+    "path_id": 2522,
+    "en": "If you want to show strength, fight me!",
+    "size": 76
+  },
+  {
+    "id": "T04_19",
+    "path_id": 2129,
+    "en": "If you lack confidence, give it up.",
+    "size": 74
+  },
+  {
+    "id": "T04_20",
+    "path_id": 1891,
+    "en": "Let's fight fair and square right now!",
+    "size": 78
+  },
+  {
+    "id": "T05_01",
+    "path_id": 2115,
+    "en": "I'll bet everything on this fist.",
+    "size": 78
+  },
+  {
+    "id": "T05_02",
+    "path_id": 386,
+    "en": "I'll protect everyone! Myself!",
+    "size": 78
+  },
+  {
+    "id": "T05_03",
+    "path_id": 1728,
+    "en": "I'll score a KO in one hit!",
+    "size": 78
+  },
+  {
+    "id": "T05_04",
+    "path_id": 897,
+    "en": "Take this fist head-on!",
+    "size": 78
+  },
+  {
+    "id": "T05_05",
+    "path_id": 782,
+    "en": "This is my real fist!",
+    "size": 78
+  },
+  {
+    "id": "T05_06",
+    "path_id": 3189,
+    "en": "I'll take that fight head-on!",
+    "size": 78
+  },
+  {
+    "id": "T05_07",
+    "path_id": 1096,
+    "en": "I'll stop you right here!",
+    "size": 78
+  },
+  {
+    "id": "T05_08",
+    "path_id": 3396,
+    "en": "If it's a fair fight, I'll take it right now!",
+    "size": 78
+  },
+  {
+    "id": "T05_09",
+    "path_id": 968,
+    "en": "For everyone's sake, I can't lose!",
+    "size": 78
+  },
+  {
+    "id": "T05_10",
+    "path_id": 66,
+    "en": "I'll take you on myself!",
+    "size": 78
+  },
+  {
+    "id": "T05_11",
+    "path_id": 3020,
+    "en": "Sorry, I'm going to win!",
+    "size": 78
+  },
+  {
+    "id": "T05_12",
+    "path_id": 651,
+    "en": "Leave this fight to me.",
+    "size": 78
+  },
+  {
+    "id": "T05_13",
+    "path_id": 554,
+    "en": "I won't let a single person get hurt!",
+    "size": 78
+  },
+  {
+    "id": "T05_14",
+    "path_id": 402,
+    "en": "I'll win on my honor as boss!",
+    "size": 78
+  },
+  {
+    "id": "T05_15",
+    "path_id": 354,
+    "en": "I'm going all out now!",
+    "size": 78
+  },
+  {
+    "id": "T05_16",
+    "path_id": 3081,
+    "en": "Think you can beat me? Prove it!",
+    "size": 78
+  },
+  {
+    "id": "T05_17",
+    "path_id": 887,
+    "en": "I don't take fights I can't win.",
+    "size": 78
+  },
+  {
+    "id": "T05_18",
+    "path_id": 2912,
+    "en": "If you insist, I'll fight you.",
+    "size": 78
+  },
+  {
+    "id": "T05_19",
+    "path_id": 3716,
+    "en": "I don't intend to lose to anyone!",
+    "size": 78
+  },
+  {
+    "id": "T05_20",
+    "path_id": 657,
+    "en": "I'll take any attack you throw!",
+    "size": 78
+  },
+  {
+    "id": "T06_01",
+    "path_id": 1102,
+    "en": "I'll break you. That's all.",
+    "size": 78
+  },
+  {
+    "id": "T06_02",
+    "path_id": 1379,
+    "en": "Your life isn't safe with me.",
+    "size": 78
+  },
+  {
+    "id": "T06_03",
+    "path_id": 2267,
+    "en": "Are you ready to die?",
+    "size": 78
+  },
+  {
+    "id": "T06_04",
+    "path_id": 1208,
+    "en": "Pay for it with your life.",
+    "size": 78
+  },
+  {
+    "id": "T06_05",
+    "path_id": 942,
+    "en": "Get out of my sight now.",
+    "size": 78
+  },
+  {
+    "id": "T06_06",
+    "path_id": 2334,
+    "en": "Don't think you'll get home in one piece.",
+    "size": 76
+  },
+  {
+    "id": "T06_07",
+    "path_id": 3021,
+    "en": "You'll be seaweed in the tide!",
+    "size": 78
+  },
+  {
+    "id": "T06_08",
+    "path_id": 1297,
+    "en": "The real terror starts now.",
+    "size": 78
+  },
+  {
+    "id": "T06_09",
+    "path_id": 2954,
+    "en": "I'll send you straight to hell.",
+    "size": 78
+  },
+  {
+    "id": "T06_10",
+    "path_id": 3468,
+    "en": "Get ready to break a few bones.",
+    "size": 78
+  },
+  {
+    "id": "T06_11",
+    "path_id": 2243,
+    "en": "I'll crush your fist to pieces.",
+    "size": 78
+  },
+  {
+    "id": "T06_12",
+    "path_id": 2398,
+    "en": "Someone like you is no match for me.",
+    "size": 78
+  },
+  {
+    "id": "T06_13",
+    "path_id": 1665,
+    "en": "I'll beat you and that's all there is to it.",
+    "size": 74
+  },
+  {
+    "id": "T06_14",
+    "path_id": 2259,
+    "en": "Do you really want me to beat you?",
+    "size": 78
+  },
+  {
+    "id": "T06_15",
+    "path_id": 582,
+    "en": "I'm not letting you get away.",
+    "size": 78
+  },
+  {
+    "id": "T06_16",
+    "path_id": 50,
+    "en": "You'll see your life flash before you.",
+    "size": 78
+  },
+  {
+    "id": "T06_17",
+    "path_id": 3750,
+    "en": "You're finished now.",
+    "size": 78
+  },
+  {
+    "id": "T06_18",
+    "path_id": 3751,
+    "en": "Die and learn how weak you are.",
+    "size": 78
+  },
+  {
+    "id": "T06_19",
+    "path_id": 1324,
+    "en": "I'll take you all the way to hell.",
+    "size": 78
+  },
+  {
+    "id": "T06_20",
+    "path_id": 863,
+    "en": "Come at me. I'll end it in a flash.",
+    "size": 78
+  },
+  {
+    "id": "T07_01",
+    "path_id": 2338,
+    "en": "Get down on the ground and crawl!",
+    "size": 78
+  },
+  {
+    "id": "T07_02",
+    "path_id": 3421,
+    "en": "I wanna see your face when you cry.",
+    "size": 76
+  },
+  {
+    "id": "T07_03",
+    "path_id": 3060,
+    "en": "How long can you last against me?",
+    "size": 78
+  },
+  {
+    "id": "T07_04",
+    "path_id": 531,
+    "en": "If you don't go all out, you'll get hurt.",
+    "size": 74
+  },
+  {
+    "id": "T07_05",
+    "path_id": 42,
+    "en": "The weaker the punk, the louder he barks.",
+    "size": 72
+  },
+  {
+    "id": "T07_06",
+    "path_id": 763,
+    "en": "Save your lame taunts for later.",
+    "size": 78
+  },
+  {
+    "id": "T07_07",
+    "path_id": 3322,
+    "en": "Stop hiding and come at me already!",
+    "size": 76
+  },
+  {
+    "id": "T07_08",
+    "path_id": 250,
+    "en": "Don't show me that miserable face.",
+    "size": 78
+  },
+  {
+    "id": "T07_09",
+    "path_id": 741,
+    "en": "Grovel at my feet.",
+    "size": 78
+  },
+  {
+    "id": "T07_10",
+    "path_id": 3618,
+    "en": "You think you can beat me? That's a good joke.",
+    "size": 60
+  },
+  {
+    "id": "T07_11",
+    "path_id": 3717,
+    "en": "Even if you cry now, I won't let you off.",
+    "size": 76
+  },
+  {
+    "id": "T07_12",
+    "path_id": 2549,
+    "en": "You might kill a little time for me.",
+    "size": 78
+  },
+  {
+    "id": "T07_13",
+    "path_id": 2380,
+    "en": "Weaklings should clear the way.",
+    "size": 78
+  },
+  {
+    "id": "T07_14",
+    "path_id": 1246,
+    "en": "The gap in strength is obvious, right?",
+    "size": 78
+  },
+  {
+    "id": "T07_15",
+    "path_id": 2974,
+    "en": "Die and make amends! Right now!",
+    "size": 74
+  },
+  {
+    "id": "T07_16",
+    "path_id": 332,
+    "en": "Are your legs shaking?",
+    "size": 78
+  },
+  {
+    "id": "T07_17",
+    "path_id": 2659,
+    "en": "If you're scared, wanna quit?",
+    "size": 78
+  },
+  {
+    "id": "T07_18",
+    "path_id": 3347,
+    "en": "Hurry up and become my toy.",
+    "size": 78
+  },
+  {
+    "id": "T07_19",
+    "path_id": 2161,
+    "en": "Don't lose in a boring way, okay?",
+    "size": 78
+  },
+  {
+    "id": "T07_20",
+    "path_id": 1918,
+    "en": "Try as hard as you can to resist.",
+    "size": 78
+  },
+  {
+    "id": "T08_01",
+    "path_id": 1314,
+    "en": "You really think you can win against me?",
+    "size": 70
+  },
+  {
+    "id": "T08_02",
+    "path_id": 1304,
+    "en": "Wanna try dying just once?",
+    "size": 78
+  },
+  {
+    "id": "T08_03",
+    "path_id": 2342,
+    "en": "I wanna see your scared face.",
+    "size": 78
+  },
+  {
+    "id": "T08_04",
+    "path_id": 2270,
+    "en": "You're a century too early to beat me.",
+    "size": 78
+  },
+  {
+    "id": "T08_05",
+    "path_id": 3229,
+    "en": "Hurry up and fight me already!",
+    "size": 78
+  },
+  {
+    "id": "T08_06",
+    "path_id": 2758,
+    "en": "Can you entertain me at least?",
+    "size": 78
+  },
+  {
+    "id": "T08_07",
+    "path_id": 3371,
+    "en": "You okay? You're pulling back already.",
+    "size": 70
+  },
+  {
+    "id": "T08_08",
+    "path_id": 277,
+    "en": "If you cry later, don't blame me.",
+    "size": 78
+  },
+  {
+    "id": "T08_09",
+    "path_id": 3798,
+    "en": "I'll end it with one hit.",
+    "size": 78
+  },
+  {
+    "id": "T08_10",
+    "path_id": 1394,
+    "en": "Fine, I'll take you on.",
+    "size": 78
+  },
+  {
+    "id": "T08_11",
+    "path_id": 575,
+    "en": "You've got some nerve there.",
+    "size": 78
+  },
+  {
+    "id": "T08_12",
+    "path_id": 2212,
+    "en": "Guess you won't learn until you die.",
+    "size": 76
+  },
+  {
+    "id": "T08_13",
+    "path_id": 1787,
+    "en": "Don't pull any stupid stunts.",
+    "size": 78
+  },
+  {
+    "id": "T08_14",
+    "path_id": 1553,
+    "en": "If you take me lightly, you'll get hurt.",
+    "size": 76
+  },
+  {
+    "id": "T08_15",
+    "path_id": 3682,
+    "en": "I'll beat that attitude out of you.",
+    "size": 78
+  },
+  {
+    "id": "T08_16",
+    "path_id": 3048,
+    "en": "Looks like you need a lesson.",
+    "size": 78
+  },
+  {
+    "id": "T08_17",
+    "path_id": 1501,
+    "en": "Are you ready for this yet?",
+    "size": 78
+  },
+  {
+    "id": "T08_18",
+    "path_id": 819,
+    "en": "Wanna try a futile last stand?",
+    "size": 78
+  },
+  {
+    "id": "T08_19",
+    "path_id": 970,
+    "en": "Let your guard down and you might die.",
+    "size": 76
+  },
+  {
+    "id": "T08_20",
+    "path_id": 1530,
+    "en": "Could you limit the clowning to your face?",
+    "size": 64
+  },
+  {
+    "id": "T09_01",
+    "path_id": 2923,
+    "en": "My heart is pounding nonstop.",
+    "size": 78
+  },
+  {
+    "id": "T09_02",
+    "path_id": 1694,
+    "en": "Tell me what this feeling really is.",
+    "size": 78
+  },
+  {
+    "id": "T09_03",
+    "path_id": 2523,
+    "en": "When you stare like that, I get shy.",
+    "size": 78
+  },
+  {
+    "id": "T09_04",
+    "path_id": 608,
+    "en": "Somehow my heart feels warm.",
+    "size": 78
+  },
+  {
+    "id": "T09_05",
+    "path_id": 3495,
+    "en": "Just talking to you makes me happy.",
+    "size": 78
+  },
+  {
+    "id": "T09_06",
+    "path_id": 2563,
+    "en": "Do you hate me that much?",
+    "size": 78
+  },
+  {
+    "id": "T09_07",
+    "path_id": 1848,
+    "en": "Fighting you hurts too much.",
+    "size": 78
+  },
+  {
+    "id": "T09_08",
+    "path_id": 1963,
+    "en": "Could this be a crush on you?!",
+    "size": 78
+  },
+  {
+    "id": "T09_09",
+    "path_id": 954,
+    "en": "I want to tell you how I feel.",
+    "size": 78
+  },
+  {
+    "id": "T09_10",
+    "path_id": 2382,
+    "en": "When you glare at me, it hurts.",
+    "size": 78
+  },
+  {
+    "id": "T09_11",
+    "path_id": 1699,
+    "en": "I can't let things end like this!",
+    "size": 78
+  },
+  {
+    "id": "T09_12",
+    "path_id": 1675,
+    "en": "I want to get closer to you!",
+    "size": 78
+  },
+  {
+    "id": "T09_13",
+    "path_id": 751,
+    "en": "I'll fight with all my heart!",
+    "size": 78
+  },
+  {
+    "id": "T09_14",
+    "path_id": 2315,
+    "en": "Do you really know how I feel?",
+    "size": 78
+  },
+  {
+    "id": "T09_15",
+    "path_id": 1181,
+    "en": "I'm serious. This isn't a joke.",
+    "size": 78
+  },
+  {
+    "id": "T09_16",
+    "path_id": 3218,
+    "en": "You're someone special to me!",
+    "size": 78
+  },
+  {
+    "id": "T09_17",
+    "path_id": 838,
+    "en": "I'm sure this is destiny.",
+    "size": 78
+  },
+  {
+    "id": "T09_18",
+    "path_id": 166,
+    "en": "Please accept my feelings for you!",
+    "size": 78
+  },
+  {
+    "id": "T09_19",
+    "path_id": 2642,
+    "en": "I'm crazy about you!",
+    "size": 78
+  },
+  {
+    "id": "T09_20",
+    "path_id": 3316,
+    "en": "Come on! Let's deepen our bond!",
+    "size": 78
+  }
+]
